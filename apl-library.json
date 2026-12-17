@@ -1,0 +1,20 @@
+{
+  "name": "pathlib3x",
+  "package": "pathlib3x",
+  "version": "1.0.0",
+  "title": "مكتبة pathlib3x للغة APL",
+  "description": "مكتبة pathlib3x للغة APL. كلمات عربية للغة APL تلف حزمة pathlib3x.",
+  "entry": "pathlib3x_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pathlib3x"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pathlib3x"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pathlib3x"
+}
