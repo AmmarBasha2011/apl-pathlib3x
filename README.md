@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة pathlib3x للغة APL
 
 مكتبة pathlib3x للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pathlib3x`.
